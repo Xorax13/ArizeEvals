@@ -1,0 +1,18 @@
+# Secrets
+.env
+
+# Python virtualenv
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python caches
+__pycache__/
+*.py[cod]
+
+# Local agent/editor settings
+.claude/
+
+# Agent-generated demo output (produced when you run the notebook)
+*_Financial_Report_*.md

@@ -1,0 +1,18 @@
+# Arize 101 Workshop notebook dependencies
+# Matches the %pip install line in the notebook, plus local-run extras.
+
+# Core agent + tracing stack
+claude-agent-sdk
+openinference-instrumentation-claude-agent-sdk
+anthropic
+
+# Arize AX + Phoenix evals
+arize
+arize-otel
+arize-phoenix
+
+# Local-run extras (Colab bundles these; we need them explicitly)
+python-dotenv      # load secrets from .env instead of google.colab.userdata
+pandas             # used throughout the notebook
+jupyterlab         # run the notebook locally
+ipykernel          # register the venv as a Jupyter kernel
